@@ -1,0 +1,108 @@
+# Large files and models
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.joblib
+*.pt
+*.pth
+*.onnx
+*.pb
+*.tflite
+*.bin
+*.safetensors
+*.ckpt
+*.weights
+*.model
+
+# Large datasets
+*.csv
+*.parquet
+*.feather
+*.arrow
+*.json
+*.jsonl
+*.tsv
+*.txt
+*.log
+
+# Compressed files
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+
+# Media files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.mp3
+*.wav
+*.flac
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.svg
+*.ico
+*.pdf
+*.epub
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE and OS files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.dylib
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Large directories
+node_modules/
+bower_components/
+safaribooks/
+Books/
+data/
+datasets/
+models/
+checkpoints/
+logs/
+cache/
+.cache/
